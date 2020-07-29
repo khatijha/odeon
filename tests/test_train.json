@@ -1,11 +1,11 @@
 {
     "data_sources": {
-        "train": "/media/data/ISPRS_article/generation/zone1_train.csv",
-        "percentage_val": 0.3
+        "train": "/home/dlsupport/data/odeon_data/test_generation/train.csv",
+        "val": "/home/dlsupport/data/odeon_data/test_generation/val.csv"
     },
     "model_setup": {
         "name": "unet",
-        "output_folder": "/tmp",
+        "output_folder": "/home/dlsupport/data/odeon_data/test_generation",
         "filename": "unet.pth"
     }, 
     "train_setup": {}
